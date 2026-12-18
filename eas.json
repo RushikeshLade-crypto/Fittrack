@@ -1,0 +1,11 @@
+{
+  "build": {
+    "development": { "developmentClient": true, "distribution": "internal" },
+    "preview": {
+      "distribution": "internal",
+      "env": { "FITTRACK_OFFLINE": "1" },
+      "android": { "buildType": "apk" }
+    },
+    "production": { "env": { "FITTRACK_OFFLINE": "1" }, "android": { "buildType": "app-bundle" } }
+  }
+}
